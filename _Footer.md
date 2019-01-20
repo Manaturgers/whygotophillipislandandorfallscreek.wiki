@@ -1,1 +1,1 @@
-### _This informative Website brought to you by Model Receptionist on behalf of Manaturgers._
+### _This informative Website brought to you by Model Receptionist on behalf of Manaturgers._ ![](http://museumofgiggles.com/v2/wp-content/uploads/NeorahPaul2015-150a-600x408.jpg)
