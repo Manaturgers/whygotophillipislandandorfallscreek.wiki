@@ -1,5 +1,5 @@
 # Why would you go to Phillip Island or Falls Creek?
-### This website was created by the Model Receptionist on behalf of the Manaturgers. The purpose of this website is to inform as to the many joys and wonders of these two prime holiday destinations in Victoria. 
+### This website was created by the Model Receptionist on behalf of the Manaturgers. The purpose of this website is to inform as to the many joys and wonders of these two Victorian holiday destinations. 
 
 While no excuse is ever satisfactory for missing Manaturger events, or reducing the likelihood of quorum being achieved, the following information chronicles the events that prevented me from attending certain Manaturger meetings.
 
