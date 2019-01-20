@@ -14,4 +14,4 @@ _Several people drown at Woolamai Beach each year, particularly in the summer mo
 
 ![Pingus](https://www.australia.com/content/australia/en_ie/places/vic/phillip-island/_jcr_content/hero/image.adapt.1663.medium.jpg)
 
-_Tourists of Damian's ethnicity love the Phillip Island Penguin Parade._
+_Tourists, particularly of Damian's ethnicity, love the Phillip Island Penguin Parade._
