@@ -8,7 +8,7 @@ While no excuse is ever satisfactory for missing Manaturger events, or reducing 
 
 ![Woolamai](https://www.visitvictoria.com/-/media/images/phillip-island/things-to-do/nature-and-wildlife/beaches-and-coastlines/cape-woolamai_pi_r_supplied_118888_1150x863.jpg?h=600&iar=1&mh=600&mw=800&w=800&ts=20171115071205&hash=852A5C03100FE5529DFE9441114376D4)
 
-_Every year, several people drown at Woolamai Beach. Fun!_
+_Several people drown at Woolamai Beach each year, particularly in the summer months. Fun!_
 
 
 
