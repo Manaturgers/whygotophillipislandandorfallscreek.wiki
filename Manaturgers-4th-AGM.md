@@ -1,0 +1,10 @@
+# Why would you go to Phillip Island or Falls Creek
+### This website was created by the Model Receptionist on behalf of the Manaturgers in order to provide information as to the many joys and wonders of these two prime holiday destinations in Victoria. 
+
+While no excuse is ever satisfactory for missing Manaturger events, or reducing the likelihood of quorum being achieved, the following information chronicles the events that prevented me from attending certain Manaturger meetings.
+
+![Woolamai](https://www.visitvictoria.com/-/media/images/phillip-island/things-to-do/nature-and-wildlife/beaches-and-coastlines/cape-woolamai_pi_r_supplied_118888_1150x863.jpg?h=600&iar=1&mh=600&mw=800&w=800&ts=20171115071205&hash=852A5C03100FE5529DFE9441114376D4)
+***
+_Every year, several people drown at Woolamai Beach. Fun!_
+![Pingus](https://www.australia.com/content/australia/en_ie/places/vic/phillip-island/_jcr_content/hero/image.adapt.1663.medium.jpg)
+_People, especially of Damian's ethnicity, love the Phillip Island Penguin Parade_
