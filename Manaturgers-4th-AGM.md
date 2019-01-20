@@ -10,5 +10,8 @@ While no excuse is ever satisfactory for missing Manaturger events, or reducing 
 
 _Every year, several people drown at Woolamai Beach. Fun!_
 
+
+
 ![Pingus](https://www.australia.com/content/australia/en_ie/places/vic/phillip-island/_jcr_content/hero/image.adapt.1663.medium.jpg)
+
 _People, especially of Damian's ethnicity, love the Phillip Island Penguin Parade_
