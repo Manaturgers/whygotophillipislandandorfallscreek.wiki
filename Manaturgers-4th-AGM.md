@@ -6,6 +6,10 @@ While no excuse is ever satisfactory for missing Manaturger events, or reducing 
 ***
 # PHILLIP ISLAND
 
+Phillip island is an Australian Island roughly 140km southeast of Melbourne, Victoria, originally inhabited by the Yalloc Bulluk clan of Bunurong people of the Kulin nation. On the 5th of January, 1798, George Bass came in and fucked their shit up, runnning train on those poor bitches. George named the island after Governor Arthur Phillip, the first Governor of New South Wales.
+
+A 2011 Census reported the island's permanent population 
+
 ![Woolamai](https://www.visitvictoria.com/-/media/images/phillip-island/things-to-do/nature-and-wildlife/beaches-and-coastlines/cape-woolamai_pi_r_supplied_118888_1150x863.jpg?h=600&iar=1&mh=600&mw=800&w=800&ts=20171115071205&hash=852A5C03100FE5529DFE9441114376D4)
 
 _Several people drown at Woolamai Beach each year, particularly in the summer months. Fun!_
