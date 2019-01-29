@@ -1,10 +1,10 @@
 # Why would you go to Phillip Island or Falls Creek?
 ### This website was created by the Model Receptionist on behalf of the Manaturgers. The purpose of this website is to inform as to the many joys and wonders of these two Victorian holiday destinations. 
-<p align="center">centered text</p>
+
 While no excuse is ever satisfactory for missing Manaturger events, or reducing the likelihood of quorum being achieved, the following information chronicles the events that prevented me from attending certain Manaturger meetings in the past Manayear.
-
+<p align="center">
 ![](https://66.media.tumblr.com/dd6612f2a839dd2b0adacd12bb015331/tumblr_mqrlf0DlGW1sd9sd7o1_400.gif)
-
+</p>
 ***
 # PHILLIP ISLAND
 
