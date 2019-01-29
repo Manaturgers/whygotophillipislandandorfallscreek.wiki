@@ -7,55 +7,54 @@ While no excuse is ever satisfactory for missing Manaturger events, or reducing 
 
 Phillip Island is an Australian Island roughly 140km southeast of Melbourne, Victoria. Originally inhabited by the Yalloc Bulluk clan of Bunurong people of the Kulin nation, the 5th of January, 1798 saw George Bass come in and fuck their shit right up, runnning train on those poor bitches. George named the island after a white dude - Governor Arthur Phillip, the first Governor of New South Wales. This great man was also the great-great-grandfather of the considerably less-great James Arthur Brennan.
 
-A 2011 Census reported the island's permanent population of 9,406 (plus one vagrant Jewish / Portuguese / Dutch / Italian male - age difficult to determine due to undersize frame yet obviously balding scalp).  Please follow the [link](https://www.pornhub.com/view_video.php?viewkey=ph5c09382594888) here to see a short video compilation of some of the greatest features Phillip Island has to offer.
+A 2011 Census reported the island's permanent population of 9,406 (plus one vagrant Jewish / Portuguese / Dutch / Italian male - age difficult to determine due to undersize frame yet obviously balding scalp). 
 
-***
+
 ![Woolamai](https://www.visitvictoria.com/-/media/images/phillip-island/things-to-do/nature-and-wildlife/beaches-and-coastlines/cape-woolamai_pi_r_supplied_118888_1150x863.jpg?h=600&iar=1&mh=600&mw=800&w=800&ts=20171115071205&hash=852A5C03100FE5529DFE9441114376D4)
 _Several people drown at Woolamai Beach each year, particularly in the summer months. Fun!_
 [See here for a 48 hour surf forecast for Woolamai!](http://www.surf-forecast.com/breaks/Woolamai/forecasts/latest)
-***
+
 
 
 
 ![Pingus](https://www.australia.com/content/australia/en_ie/places/vic/phillip-island/_jcr_content/hero/image.adapt.1663.medium.jpg)
 _Tourists, particularly of Damian's ethnicity, love the Phillip Island Penguin Parade._
-***
 
 
-Phillip Island is world renowned for its diverse surf breaks that work on both high, mid, and low tides. Due to the close proximity to Melbourne, day trips to the island are a frequent occurrence for the Model Receptionist, and often occur with little planning or notification of important agencies. 
+Phillip Island is world renowned for its diverse surf breaks that work on both high, mid, and low tides. Due to the close proximity to Melbourne, day trips to the island are a frequent occurrence for the Model Receptionist, and often occur with little planning or notification of important agencies. Please click [here](https://www.pornhub.com/view_video.php?viewkey=ph5c09382594888) to see a short video compilation of some of the greatest features Phillip Island has to offer.
 
-Please see the picture below for a basic guide to the various surf breaks around Phillip Island. 
-
+Below is a basic guide to the various surf breaks around Phillip Island. 
 ![](http://theislantissurfexperience.com.au/wp-content/uploads/2014/02/Islantis-Map-Bold.jpg) 
+_Phillip Island's numerous surf breaks._
 
 
 
 ![Pigdoggin' in the pit](https://www.visitphillipisland.com/wp-content/uploads/2014/01/Phillip-Island-National-Surfing-Reserve-Book-Image.jpg)
-_The beach breaks at Phillip Island allow capable surfers to get pitted._
-This [link](https://www.pornhub.com/view_video.php?viewkey=ph5c13f6a2488a1) actually re-directs to a video playlist of some of the best tubes caught on camera at Phillip Island.
-***
+_The beach breaks at Phillip Island allow capable surfers to get pitted. This [link](https://www.pornhub.com/view_video.php?viewkey=ph5c13f6a2488a1) actually re-directs to a video playlist of some of the best tubes caught on camera at Phillip Island._
+
+
 
 
 
 ![Pitted](https://www.thespruceeats.com/thmb/uF6ywTHa2qxPD9nOonw21s7wNkk=/1999x1500/filters:no_upscale():max_bytes(150000):strip_icc()/Greekolives-GettyImages-87114126-598b34640d327a0011750e06.jpg)
 _Much like the surfing population of Phillip Island, these olives are about to get fuckin' pitted._
-***
+
 
 
 
 ![Pita](https://cdn.apartmenttherapy.info/image/fetch/w_800,c_fit/https://s3.amazonaws.com/pixtruder/original_images/a7d6a0adbd72689089a7ff42c397764cc34fd5d1)
 _Many surfers enjoy Phillip Island for the fantastic waves. It is a great place to get pita'd._
-***
+
 ![Wooden board](https://scontent-syd2-1.xx.fbcdn.net/v/t1.15752-0/s261x260/44898793_689221458144882_6107669105249091584_n.jpg?_nc_cat=100&_nc_ht=scontent-syd2-1.xx&oh=759a8040ca0594309ccc55b1228a4d55&oe=5CBD3AEE)
 
 _A board I surfed, crafted from the wood that Kate Winslet clung to at the end of Titanic - true story._
 
-***
+
 
 Phillip Island also capably hosts those there to get absolutely fuck eyed. See the below picture for an example of a complete piece of shit enjoying some of the nightlife on offer at Phillip Island.
 
 ![](https://scontent-syd2-1.xx.fbcdn.net/v/t1.15752-9/49813217_2210844229182148_8539611628423872512_n.jpg?_nc_cat=110&_nc_ht=scontent-syd2-1.xx&oh=c655fc9450f89ad53a5bd462cc85eb8f&oe=5CBF08DD)
-_Look at this fucking wrinkly old scrotum!_
+_Look at this fucking piece of shit._
 ***
 # FALLS CREEK
 
