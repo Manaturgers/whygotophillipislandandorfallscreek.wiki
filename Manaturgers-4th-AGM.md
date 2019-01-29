@@ -21,6 +21,12 @@ _Tourists, particularly of Damian's ethnicity, love the Phillip Island Penguin P
 ***
 
 
+Phillip Island is world renowned for its diverse surf breaks that work on both high, mid, and low tides. Due to the close proximity to Melbourne, day trips to the island are a frequent occurrence for the Model Receptionist, and often occur with little planning or notification of important agencies. 
+
+The picture below is a guide for the various surf breaks around Phillip Island. 
+![](http://theislantissurfexperience.com.au/wp-content/uploads/2014/02/Islantis-Map-Bold.jpg) 
+[Surf forecast for Woolamai](http://www.surf-forecast.com/breaks/Woolamai/forecasts/latest)
+
 
 ![Pigdoggin' in the pit](https://www.visitphillipisland.com/wp-content/uploads/2014/01/Phillip-Island-National-Surfing-Reserve-Book-Image.jpg)
 _The beach breaks at Phillip Island allow capable surfers to get pitted._
@@ -44,11 +50,11 @@ _A board I surfed, crafted from the wood that Kate Winslet clung to at the end o
 ***
 # FALLS CREEK
 
-Falls Creek is the undisputed best place on the face of this planet. Located in the Victorian Alps, 350 kilometers northeast from Melbourne. Day trips are almost impossible from Melbourne, with the Model Receptionist having only completed a single day trip to Falls Creek in his considerable time on this planet. With a peak elevation of 1,830 metres above sea level, this place straight up fuckin' dominates. 
+Falls Creek is the undisputed best place on the face of this planet. Located in the Victorian Alps, 350 kilometers northeast from Melbourne, day trips are almost impossible from Melbourne. Indeed, the Model Receptionist has only completed a single day trip to Falls Creek in his considerable time alive. With a peak elevation of 1,830 metres above sea level, this place straight up fuckin' dominates. 
 
-Boasting four terrain parks, 14 lifts, and an average snowfall of four metres per-year, Falls Creek is officially where I would like to be buried when I die at the sprightly age of 9,000 years old. 
+Boasting four terrain parks, 14 lifts, and an average snowfall of four metres per-year, Falls Creek is officially where I would like to be buried when I die at the sprightly age of 9,000 years old. I am nearly half way there. 
 
-However, Falls Creek is not without it's disadvantages. Compared to the more accessible Mount Buller, Falls Creek has far less Indian folk wearing jeans, tobogganing down main runs. However, with a keen eye, one can usually spot a jovial Indian wearing saturated denim on the slopes! Individuals with racial prejudice, such as Denis, will find this an easy task.
+However, Falls Creek is not without its disadvantages. Compared to the more accessible Mount Buller, Falls Creek has far less Indian folk wearing jeans, tobogganing down main runs. However, with a keen eye, one can usually spot a jovial Indian wearing saturated denim on the slopes! Individuals with a strong proclivity for racial prejudice (such as Denis) will find this an easy task!
 
 ![](https://skimap.org/data/1164/2205/1502395738jpg_render.jpg)
 _A trail map of Falls Creek. Interestingly, 'Black Runs' are for people of all skin colours - not just blacks, Denis!_
