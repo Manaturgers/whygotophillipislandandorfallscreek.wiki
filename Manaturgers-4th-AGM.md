@@ -48,6 +48,11 @@ Falls Creek is the undisputed best place on the face of this planet. Located in 
 
 Boasting four terrain parks, 14 lifts, and an average snowfall of four metres per-year, Falls Creek is officially where I would like to be buried when I die at the sprightly age of 9,000 years old. 
 
+However, Falls Creek is not without it's disadvantages. Compared to the more accessible Mount Buller, Falls Creek has far less Indian folk wearing jeans, tobogganing down main runs. However, with a keen eye, one can usually spot a jovial Indian wearing saturated denim on the slopes! Individuals with racial prejudice, such as Denis, will find this an easy task.
+
+![](https://skimap.org/data/1164/2205/1502395738jpg_render.jpg)
+_A trail map of Falls Creek. Interestingly, 'Black Runs' are for people of all skin colours - not just blacks, Denis!_
+
 While it can be an expensive holiday, the mmrz are well worth it. Cheaper accommodation options exist off the mountain, allowing for maximum gnar with minimum destruction of the wallet. 
 
 Below are several photos from the past year at Falls Creek courtesy of the Model Receptionist.
