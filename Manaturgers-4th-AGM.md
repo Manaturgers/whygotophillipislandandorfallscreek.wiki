@@ -12,7 +12,7 @@ A 2011 Census reported the island's permanent population of 9,406 (plus one vagr
 
 ![Woolamai](https://www.visitvictoria.com/-/media/images/phillip-island/things-to-do/nature-and-wildlife/beaches-and-coastlines/cape-woolamai_pi_r_supplied_118888_1150x863.jpg?h=600&iar=1&mh=600&mw=800&w=800&ts=20171115071205&hash=852A5C03100FE5529DFE9441114376D4)
 _Several people drown at Woolamai Beach each year, particularly in the summer months. Fun!_
-[See here for a 48 hour surf forecast for Woolamai!](http://www.surf-forecast.com/breaks/Woolamai/forecasts/latest)
+[See here for a 48 hour surf forecast for Woolamai!] (http://www.surf-forecast.com/breaks/Woolamai/forecasts/latest) _You can find a time when the waves are most powerful to maximise your chances of seeing a tourist drown.
 
 
 
@@ -62,7 +62,7 @@ Falls Creek is the undisputed best place on the face of this planet. Located in 
 
 Boasting four terrain parks, 14 lifts, and an average snowfall of four metres per-year, Falls Creek is officially where I would like to be buried when I die at the sprightly age of 9,000 years old. I am nearly half way there. 
 
-However, Falls Creek is not without its disadvantages. Compared to the more accessible Mount Buller, Falls Creek has far less Indian folk wearing jeans, tobogganing down main runs. However, with a keen eye, one can usually spot a jovial Indian wearing saturated denim on the slopes! Individuals with a strong proclivity for racial prejudice (such as Denis) will find this an easy task!
+However, Falls Creek is not without its disadvantages. Compared to the more accessible Mount Buller, Falls Creek has far less Indian folk wearing jeans, tobogganing down main runs. However, with a keen eye, one can usually spot a jovial Indian wearing saturated denim on the slopes! Individuals with a strong proclivity for racial prejudice (such as Denis) will find this an easy task.
 
 ![](https://skimap.org/data/1164/2205/1502395738jpg_render.jpg)
 _A trail map of Falls Creek. Interestingly, 'Black Runs' are for people of all skin colours - not just blacks, Denis!_
