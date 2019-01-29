@@ -7,7 +7,7 @@ While no excuse is ever satisfactory for missing Manaturger events, or reducing 
 
 Phillip Island is an Australian Island roughly 140km southeast of Melbourne, Victoria. Originally inhabited by the Yalloc Bulluk clan of Bunurong people of the Kulin nation, the 5th of January, 1798 saw George Bass come in and fuck their shit right up, runnning train on those poor bitches. George named the island after a white dude - Governor Arthur Phillip, the first Governor of New South Wales. This great man was also the great-great-grandfather of the considerably less-great James Arthur Brennan.
 
-A 2011 Census reported the island's permanent population of 9,406 (plus one vagrant Jewish / Portuguese / Dutch / Italian male - age difficult to determine due to undersize frame yet obviously balding scalp).  
+A 2011 Census reported the island's permanent population of 9,406 (plus one vagrant Jewish / Portuguese / Dutch / Italian male - age difficult to determine due to undersize frame yet obviously balding scalp).  Please follow the [link](https://www.pornhub.com/view_video.php?viewkey=ph5c09382594888) here to see a short video compilation of some of the greatest features Phillip Island has to offer.
 
 ***
 ![Woolamai](https://www.visitvictoria.com/-/media/images/phillip-island/things-to-do/nature-and-wildlife/beaches-and-coastlines/cape-woolamai_pi_r_supplied_118888_1150x863.jpg?h=600&iar=1&mh=600&mw=800&w=800&ts=20171115071205&hash=852A5C03100FE5529DFE9441114376D4)
@@ -32,6 +32,7 @@ Please see the picture below for a basic guide to the various surf breaks around
 
 ![Pigdoggin' in the pit](https://www.visitphillipisland.com/wp-content/uploads/2014/01/Phillip-Island-National-Surfing-Reserve-Book-Image.jpg)
 _The beach breaks at Phillip Island allow capable surfers to get pitted._
+This [link](https://www.pornhub.com/view_video.php?viewkey=ph5c13f6a2488a1) actually re-directs to a video playlist of some of the best tubes caught on camera at Phillip Island.
 ***
 
 
@@ -49,9 +50,12 @@ _Many surfers enjoy Phillip Island for the fantastic waves. It is a great place 
 
 _A board I surfed, crafted from the wood that Kate Winslet clung to at the end of Titanic - true story._
 
-Phillip Island also capably hosts those there to get absolutely fuck eyed. See the below picture for an example of a complete piece of shit enjoying some of the nightlife on offer at Phillip Island.
-![](https://scontent-syd2-1.xx.fbcdn.net/v/t1.15752-9/49813217_2210844229182148_8539611628423872512_n.jpg?_nc_cat=110&_nc_ht=scontent-syd2-1.xx&oh=c655fc9450f89ad53a5bd462cc85eb8f&oe=5CBF08DD)
+***
 
+Phillip Island also capably hosts those there to get absolutely fuck eyed. See the below picture for an example of a complete piece of shit enjoying some of the nightlife on offer at Phillip Island.
+
+![](https://scontent-syd2-1.xx.fbcdn.net/v/t1.15752-9/49813217_2210844229182148_8539611628423872512_n.jpg?_nc_cat=110&_nc_ht=scontent-syd2-1.xx&oh=c655fc9450f89ad53a5bd462cc85eb8f&oe=5CBF08DD)
+_Look at this fucking wrinkly old scrotum!_
 ***
 # FALLS CREEK
 
