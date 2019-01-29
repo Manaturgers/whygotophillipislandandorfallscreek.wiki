@@ -46,8 +46,9 @@ _A board I surfed, crafted from the wood that Kate Winslet clung to at the end o
 ***
 # FALLS CREEK
 
+Falls Creek 
 ![](https://imgur.com/2ZMuSBA.png)
-_Vujan proves himself an able 'hype-man' at Falls Creek._
+_Vujan has proven himself an able 'hype-man' at Falls Creek._
 
 ![](https://imgur.com/j3CcGzE.png)
 _Falls Creek boasts dank-ass natural splendour._
@@ -55,18 +56,27 @@ _Falls Creek boasts dank-ass natural splendour._
 ![](https://imgur.com/wLK4OSn.png)
 _A snow fan employs the use of the patented 'Jim Brennan Instagram Pose'. Fantastic._
 
-
 Falls Creek lends itself to helping individuals being inverted. See the following images for reference.
+
 ![](https://imgur.com/blp57nu.png)
 ![](https://imgur.com/kDysx6y.png)
 ![](https://imgur.com/ICIacQ7.png)
 
 It also provides ample room to demonstrate one's ability to suck balls! See here:
+
 ![](https://imgur.com/gR5DHCa.png)
+
+Another attraction of Falls Creek is that it is a great place to slide on some poles - activities that all Manaturgers love! 
 
 ![](https://scontent-syd2-1.xx.fbcdn.net/v/t35.18174-12/22015621_10155112342792635_1403073462_o.jpg?_nc_cat=105&_nc_ht=scontent-syd2-1.xx&oh=29380e7f0daec2d00beefe3d0d614f28&oe=5C52DACD)
 ![](https://scontent-syd2-1.xx.fbcdn.net/v/t35.18174-12/21952549_10155112342552635_628813300_o.jpg?_nc_cat=106&_nc_ht=scontent-syd2-1.xx&oh=a7f2aa88101da4cf50b55f23f98f94e5&oe=5C52DBE1)
 ![](https://scontent-syd2-1.xx.fbcdn.net/v/t35.18174-12/21985941_10155112342847635_1972406126_o.jpg?_nc_cat=105&_nc_ht=scontent-syd2-1.xx&oh=02a2b879e471aaa79260a4085d8dda4e&oe=5C51A66B)
 
+Overall, Falls Creek is a fantastic place that is well suited to leisure time. The Manaturgers would do well to set up a big ol' gang bang up there, or at least a short holiday up there. 
+
+![](https://imgur.com/oRuwngu.png)
+Yours truly, Model Receptionist.
 
 ![](https://imgur.com/lfUMdmi.png)
+
+Enjoy the night boys. Much love <3.
