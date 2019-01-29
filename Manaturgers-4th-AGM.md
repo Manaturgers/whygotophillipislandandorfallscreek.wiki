@@ -6,8 +6,6 @@ While no excuse is ever satisfactory for missing Manaturger events, or reducing 
 ![](https://66.media.tumblr.com/dd6612f2a839dd2b0adacd12bb015331/tumblr_mqrlf0DlGW1sd9sd7o1_400.gif)
 
 ***
-
-***
 # PHILLIP ISLAND
 
 Phillip Island is an Australian Island roughly 140km southeast of Melbourne, Victoria. Originally inhabited by the Yalloc Bulluk clan of Bunurong people of the Kulin nation, the 5th of January, 1798 saw George Bass come in and fuck their shit right up, runnning train on those poor bitches. George named the island after a white dude - Governor Arthur Phillip, the first Governor of New South Wales. This great man was also the great-great-grandfather of the considerably less-great James Arthur Brennan.
