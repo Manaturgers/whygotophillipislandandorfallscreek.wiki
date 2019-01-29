@@ -45,7 +45,7 @@ _Much like the surfing population of Phillip Island, these olives are about to g
 ![Pita](https://cdn.apartmenttherapy.info/image/fetch/w_800,c_fit/https://s3.amazonaws.com/pixtruder/original_images/a7d6a0adbd72689089a7ff42c397764cc34fd5d1)
 _Many surfers enjoy Phillip Island for the fantastic waves. It is a great place to get pita'd._
 
-![Wooden board](https://scontent-syd2-1.xx.fbcdn.net/v/t1.15752-0/s261x260/44898793_689221458144882_6107669105249091584_n.jpg?_nc_cat=100&_nc_ht=scontent-syd2-1.xx&oh=759a8040ca0594309ccc55b1228a4d55&oe=5CBD3AEE)
+![Wooden board](https://scontent-syd2-1.xx.fbcdn.net/v/t1.15752-9/s2048x2048/44987669_689221454811549_4711608054611705856_n.jpg?_nc_cat=110&_nc_ht=scontent-syd2-1.xx&oh=d49154d5f8369d96be533f34c5926cd8&oe=5CB6125F)
 
 _A board I surfed, crafted from the wood that Kate Winslet clung to at the end of Titanic - true story._
 
