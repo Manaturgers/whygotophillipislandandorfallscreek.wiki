@@ -20,8 +20,7 @@ _Several people drown at Woolamai Beach each year, particularly in the summer mo
 
 _Tourists, particularly of Damian's ethnicity, love the Phillip Island Penguin Parade._
 
-![Pitted]
-(https://www.thespruceeats.com/thmb/uF6ywTHa2qxPD9nOonw21s7wNkk=/1999x1500/filters:no_upscale():max_bytes(150000):strip_icc()/Greekolives-GettyImages-87114126-598b34640d327a0011750e06.jpg)
+![Pitted](https://www.thespruceeats.com/thmb/uF6ywTHa2qxPD9nOonw21s7wNkk=/1999x1500/filters:no_upscale():max_bytes(150000):strip_icc()/Greekolives-GettyImages-87114126-598b34640d327a0011750e06.jpg)
 
 _Much like the surfing population of Phillip Island, these olives are about to get fuckin' pitted._
 
