@@ -11,25 +11,22 @@ Phillip island is an Australian Island roughly 140km southeast of Melbourne, Vic
 A 2011 Census reported the island's permanent population of 9,406 (plus one vagrant Jewish / Portuguese / Dutch / Italian male - age difficult to determine due to undersize frame yet obviously balding scalp).  
 
 ![Woolamai](https://www.visitvictoria.com/-/media/images/phillip-island/things-to-do/nature-and-wildlife/beaches-and-coastlines/cape-woolamai_pi_r_supplied_118888_1150x863.jpg?h=600&iar=1&mh=600&mw=800&w=800&ts=20171115071205&hash=852A5C03100FE5529DFE9441114376D4)
-
 _Several people drown at Woolamai Beach each year, particularly in the summer months. Fun!_
 
 
-
 ![Pingus](https://www.australia.com/content/australia/en_ie/places/vic/phillip-island/_jcr_content/hero/image.adapt.1663.medium.jpg)
-
 _Tourists, particularly of Damian's ethnicity, love the Phillip Island Penguin Parade._
 
-![Pigdoggin' in the pit](https://www.visitphillipisland.com/wp-content/uploads/2014/01/Phillip-Island-National-Surfing-Reserve-Book-Image.jpg)
 
+![Pigdoggin' in the pit](https://www.visitphillipisland.com/wp-content/uploads/2014/01/Phillip-Island-National-Surfing-Reserve-Book-Image.jpg)
 _The beach breaks at Phillip Island allow capable surfers to get pitted._
 
-![Pitted](https://www.thespruceeats.com/thmb/uF6ywTHa2qxPD9nOonw21s7wNkk=/1999x1500/filters:no_upscale():max_bytes(150000):strip_icc()/Greekolives-GettyImages-87114126-598b34640d327a0011750e06.jpg)
 
+![Pitted](https://www.thespruceeats.com/thmb/uF6ywTHa2qxPD9nOonw21s7wNkk=/1999x1500/filters:no_upscale():max_bytes(150000):strip_icc()/Greekolives-GettyImages-87114126-598b34640d327a0011750e06.jpg)
 _Much like the surfing population of Phillip Island, these olives are about to get fuckin' pitted._
 
-![Pita](https://cdn.apartmenttherapy.info/image/fetch/w_800,c_fit/https://s3.amazonaws.com/pixtruder/original_images/a7d6a0adbd72689089a7ff42c397764cc34fd5d1)
 
+![Pita](https://cdn.apartmenttherapy.info/image/fetch/w_800,c_fit/https://s3.amazonaws.com/pixtruder/original_images/a7d6a0adbd72689089a7ff42c397764cc34fd5d1)
 _Many surfers enjoy Phillip Island for the fantastic waves. It is a great place to get pita'd._
 
 ***
