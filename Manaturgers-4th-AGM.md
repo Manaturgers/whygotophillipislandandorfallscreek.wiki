@@ -8,7 +8,7 @@ While no excuse is ever satisfactory for missing Manaturger events, or reducing 
 
 Phillip island is an Australian Island roughly 140km southeast of Melbourne, Victoria, originally inhabited by the Yalloc Bulluk clan of Bunurong people of the Kulin nation. On the 5th of January, 1798, George Bass came in and fucked their shit up, runnning train on those poor bitches. George named the island after Governor Arthur Phillip, the first Governor of New South Wales.
 
-A 2011 Census reported the island's permanent population of 9,406 (plus one vagrant Jewsih / Portuguese / Dutch / Italian male - age difficult to determine due to undersize frame yet apparently balding scalp).  
+A 2011 Census reported the island's permanent population of 9,406 (plus one vagrant Jewish / Portuguese / Dutch / Italian male - age difficult to determine due to undersize frame yet obviously balding scalp).  
 
 ![Woolamai](https://www.visitvictoria.com/-/media/images/phillip-island/things-to-do/nature-and-wildlife/beaches-and-coastlines/cape-woolamai_pi_r_supplied_118888_1150x863.jpg?h=600&iar=1&mh=600&mw=800&w=800&ts=20171115071205&hash=852A5C03100FE5529DFE9441114376D4)
 
@@ -19,6 +19,10 @@ _Several people drown at Woolamai Beach each year, particularly in the summer mo
 ![Pingus](https://www.australia.com/content/australia/en_ie/places/vic/phillip-island/_jcr_content/hero/image.adapt.1663.medium.jpg)
 
 _Tourists, particularly of Damian's ethnicity, love the Phillip Island Penguin Parade._
+
+![Pigdoggin' in the pit](https://www.visitphillipisland.com/wp-content/uploads/2014/01/Phillip-Island-National-Surfing-Reserve-Book-Image.jpg)
+
+_The beach breaks at Phillip Island allow capable surfers to get pitted._
 
 ![Pitted](https://www.thespruceeats.com/thmb/uF6ywTHa2qxPD9nOonw21s7wNkk=/1999x1500/filters:no_upscale():max_bytes(150000):strip_icc()/Greekolives-GettyImages-87114126-598b34640d327a0011750e06.jpg)
 
