@@ -59,7 +59,7 @@ Below are several photos from the past year at Falls Creek courtesy of the Model
 _Falls Creek boasts dank-ass natural splendour, and even danker outfits, courtesy of the Model Receptionist, Manaturgers._
 
 ![](https://imgur.com/2ZMuSBA.png)
-_Vujan has proven himself an able 'hype-man' at Falls Creek._
+_Vujan has proven himself an able 'hype-man' at Falls Creek. He is also mah boy._
 
 ![](https://imgur.com/wLK4OSn.png)
 _A snow fan employs the use of the patented 'Jim Brennan Instagram Pose'. Fantastic._
@@ -82,8 +82,10 @@ Another attraction of Falls Creek is that it is a great place to slide on some p
 
 Overall, Falls Creek is a fantastic place that is well suited to leisure time. The Manaturgers would do well to set up a big ol' gang bang up there, or at least a short holiday up there. 
 
-![](https://imgur.com/oRuwngu.png)
 Yours truly, Model Receptionist.
+
+![](https://imgur.com/oRuwngu.png)
+
 ***
 ![](https://imgur.com/lfUMdmi.png)
 
