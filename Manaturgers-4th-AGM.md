@@ -46,12 +46,20 @@ _A board I surfed, crafted from the wood that Kate Winslet clung to at the end o
 ***
 # FALLS CREEK
 
-Falls Creek 
-![](https://imgur.com/2ZMuSBA.png)
-_Vujan has proven himself an able 'hype-man' at Falls Creek._
+Falls Creek is the undisputed best place on the face of this planet. Located in the Victorian Alps, 350 kilometers northeast from Melbourne. Day trips are almost impossible from Melbourne, with the Model Receptionist having only completed a single day trip to Falls Creek in his considerable time on this planet. With a peak elevation of 1,830 metres above sea level, this place straight up fuckin' dominates. 
+
+Boasting four terrain parks, 14 lifts, and an average snowfall of four metres per-year, Falls Creek is officially where I would like to be buried when I die at the sprightly age of 9,000 years old. 
+
+While it can be an expensive holiday, the mmrz are well worth it. Cheaper accommodation options exist off the mountain, allowing for maximum gnar with minimum destruction of the wallet. 
+
+Below are several photos from the past year at Falls Creek courtesy of the Model Receptionist.
+
 
 ![](https://imgur.com/j3CcGzE.png)
-_Falls Creek boasts dank-ass natural splendour._
+_Falls Creek boasts dank-ass natural splendour, and even danker outfits, courtesy of the Model Receptionist, Manaturgers._
+
+![](https://imgur.com/2ZMuSBA.png)
+_Vujan has proven himself an able 'hype-man' at Falls Creek._
 
 ![](https://imgur.com/wLK4OSn.png)
 _A snow fan employs the use of the patented 'Jim Brennan Instagram Pose'. Fantastic._
@@ -76,7 +84,7 @@ Overall, Falls Creek is a fantastic place that is well suited to leisure time. T
 
 ![](https://imgur.com/oRuwngu.png)
 Yours truly, Model Receptionist.
-
+***
 ![](https://imgur.com/lfUMdmi.png)
 
 Enjoy the night boys. Much love <3.
