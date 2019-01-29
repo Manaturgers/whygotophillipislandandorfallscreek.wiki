@@ -12,6 +12,7 @@ A 2011 Census reported the island's permanent population of 9,406 (plus one vagr
 ***
 ![Woolamai](https://www.visitvictoria.com/-/media/images/phillip-island/things-to-do/nature-and-wildlife/beaches-and-coastlines/cape-woolamai_pi_r_supplied_118888_1150x863.jpg?h=600&iar=1&mh=600&mw=800&w=800&ts=20171115071205&hash=852A5C03100FE5529DFE9441114376D4)
 _Several people drown at Woolamai Beach each year, particularly in the summer months. Fun!_
+[See here for a 48 hour surf forecast for Woolamai!](http://www.surf-forecast.com/breaks/Woolamai/forecasts/latest)
 ***
 
 
@@ -23,9 +24,10 @@ _Tourists, particularly of Damian's ethnicity, love the Phillip Island Penguin P
 
 Phillip Island is world renowned for its diverse surf breaks that work on both high, mid, and low tides. Due to the close proximity to Melbourne, day trips to the island are a frequent occurrence for the Model Receptionist, and often occur with little planning or notification of important agencies. 
 
-The picture below is a guide for the various surf breaks around Phillip Island. 
+Please see the picture below for a basic guide to the various surf breaks around Phillip Island. 
+
 ![](http://theislantissurfexperience.com.au/wp-content/uploads/2014/02/Islantis-Map-Bold.jpg) 
-[Surf forecast for Woolamai](http://www.surf-forecast.com/breaks/Woolamai/forecasts/latest)
+
 
 
 ![Pigdoggin' in the pit](https://www.visitphillipisland.com/wp-content/uploads/2014/01/Phillip-Island-National-Surfing-Reserve-Book-Image.jpg)
@@ -46,6 +48,9 @@ _Many surfers enjoy Phillip Island for the fantastic waves. It is a great place 
 ![Wooden board](https://scontent-syd2-1.xx.fbcdn.net/v/t1.15752-0/s261x260/44898793_689221458144882_6107669105249091584_n.jpg?_nc_cat=100&_nc_ht=scontent-syd2-1.xx&oh=759a8040ca0594309ccc55b1228a4d55&oe=5CBD3AEE)
 
 _A board I surfed, crafted from the wood that Kate Winslet clung to at the end of Titanic - true story._
+
+Phillip Island also capably hosts those there to get absolutely fuck eyed. See the below picture for an example of a complete piece of shit enjoying some of the nightlife on offer at Phillip Island.
+![](https://scontent-syd2-1.xx.fbcdn.net/v/t1.15752-9/49813217_2210844229182148_8539611628423872512_n.jpg?_nc_cat=110&_nc_ht=scontent-syd2-1.xx&oh=c655fc9450f89ad53a5bd462cc85eb8f&oe=5CBF08DD)
 
 ***
 # FALLS CREEK
