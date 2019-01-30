@@ -22,11 +22,12 @@ _*Handy Hint: Try find a time when the waves are most powerful to maximise your 
 
 
 
+
 ![Pingus](https://www.australia.com/content/australia/en_ie/places/vic/phillip-island/_jcr_content/hero/image.adapt.1663.medium.jpg)
 _Tourists, particularly of Damian's ethnicity, love the Phillip Island Penguin Parade._
 
 
-Phillip Island is world renowned for its diverse surf breaks that work on both high, mid, and low tides. Due to the close proximity to Melbourne, day trips to the island are a frequent occurrence for the Model Receptionist, and often occur with little planning or notification to senior authorities. Please click [here](https://www.pornhub.com/view_video.php?viewkey=ph5c09382594888) to see a short video compilation of some of the greatest features Phillip Island has to offer.
+Phillip Island is world renowned for its diverse surf breaks that work on both high, mid, and low tides. Due to the close proximity to Melbourne, day trips to the island are a frequent occurrence for the Model Receptionist, and often occur with little planning or notification to senior authorities. Please click [here](https://www.pornhub.com/view_video.php?viewkey=ph5c09382594888) to see a short video compilation of some of the Receptionist's greatest waves caught at Phillip Island.
 
 Below is a basic guide to the various surf breaks around Phillip Island. 
 ![](http://theislantissurfexperience.com.au/wp-content/uploads/2014/02/Islantis-Map-Bold.jpg) 
@@ -96,9 +97,9 @@ _Falls Creek boasts dank-ass natural splendour, and even danker outfits, courtes
 _Vujan has proven himself an able 'hype-man' at Falls Creek. He is also mah boy._
 
 ![](https://imgur.com/wLK4OSn.png)
-_A snow fan employs the use of the patented 'Jim Brennan Instagram Pose'. Fantastic._
+_A snow enthusiast employs the use of the patented 'Jim Brennan Instagram Pose'. Fantastic._
 
-Falls Creek lends itself to helping individuals being inverted. See the following images for reference.
+Falls Creek lends itself to helping individuals be inverted. See the following images for reference.
 
 ![](https://imgur.com/blp57nu.png)
 ![](https://imgur.com/kDysx6y.png)
