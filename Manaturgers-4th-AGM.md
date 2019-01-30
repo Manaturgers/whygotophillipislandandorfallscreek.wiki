@@ -15,8 +15,9 @@ A 2011 Census reported the island's permanent population of 9,406 (plus one vagr
 
 ![Woolamai](https://www.visitvictoria.com/-/media/images/phillip-island/things-to-do/nature-and-wildlife/beaches-and-coastlines/cape-woolamai_pi_r_supplied_118888_1150x863.jpg?h=600&iar=1&mh=600&mw=800&w=800&ts=20171115071205&hash=852A5C03100FE5529DFE9441114376D4)
 _Several people drown at Woolamai Beach each year, particularly in the summer months. Fun!_
-_See_[here for a 48 hour surf forecast for Woolamai.](http://www.surf-forecast.com/breaks/Woolamai/forecasts/latest) 
-_Handy Hint: Try find a time when the waves are most powerful to maximise your chances of seeing some people drown!_
+_See_ [here for a 48 hour surf forecast for Woolamai.](http://www.surf-forecast.com/breaks/Woolamai/forecasts/latest) 
+
+_*Handy Hint: Try find a time when the waves are most powerful to maximise your chances of seeing some people drown!_
 
 
 
