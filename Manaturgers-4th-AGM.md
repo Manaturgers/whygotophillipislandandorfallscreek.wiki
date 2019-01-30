@@ -8,7 +8,7 @@ While no excuse is ever valid for missing Manaturger events, or reducing the lik
 ***
 # PHILLIP ISLAND
 
-Phillip Island is an Australian Island roughly 140km southeast of Melbourne, Victoria. Originally inhabited by the Yalloc Bulluk clan of Bunurong people of the Kulin nation, George Bass came in on the 5th of January, 1798, and fucked their shit right up, runnning train on those poor bitches. George named the island after a white dude - Governor Arthur Phillip, the first Governor of New South Wales. This great man was also the great-great-great-grandfather of the considerably less-great James Arthur Brennan.
+Phillip Island is an Australian Island roughly 140km southeast of Melbourne, Victoria. Originally inhabited by the Yalloc Bulluk clan of Bunurong people of the Kulin nation, George Bass came in on the 5th of January 1798, and fucked their shit right up, runnning train on those poor bitches. George named the island after another white dude - Governor Arthur Phillip, the first Governor of New South Wales. This great man was also the great-great-great-grandfather of the considerably less-great James Arthur Brennan.
 
 A 2011 Census reported the island's permanent population of 9,406 (plus one vagrant Jewish / Portuguese / Dutch / Italian male - age difficult to determine due to undersize frame yet obviously balding scalp). 
 
