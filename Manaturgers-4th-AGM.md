@@ -47,9 +47,21 @@ _Much like the surfing population of Phillip Island, these olives are about to g
 ![Pita](https://cdn.apartmenttherapy.info/image/fetch/w_800,c_fit/https://s3.amazonaws.com/pixtruder/original_images/a7d6a0adbd72689089a7ff42c397764cc34fd5d1)
 _Many surfers enjoy Phillip Island for the fantastic waves. It is a great place to get pita'd._
 
+Local residents of Phillip Island are known for being jovial turds who do the old handshake trick that Brian Vasey loved so much.
+
+The photo sequence below shows an unsuspecting tourist being straight up Punk'd by a ruthless local.
+
+![](https://imgur.com/2do1ljG.png)
+![](https://imgur.com/dnDkKUI.png)
+![](https://imgur.com/b3CNbZI.png)
+![](https://imgur.com/gW6u2Q7.png)
+![](https://imgur.com/i6zZjai.png)
+_Got eem._
+
+
 ![Wooden board](https://scontent-syd2-1.xx.fbcdn.net/v/t1.15752-9/s2048x2048/44987669_689221454811549_4711608054611705856_n.jpg?_nc_cat=110&_nc_ht=scontent-syd2-1.xx&oh=d49154d5f8369d96be533f34c5926cd8&oe=5CB6125F)
 
-_A board I surfed, crafted from the wood that Kate Winslet clung to at the end of Titanic - true story._
+_A board I sarfed._
 
 
 
