@@ -41,7 +41,7 @@ _The beach breaks at Phillip Island allow capable surfers to get pitted. This [l
 
 ![Damo](https://i.imgur.com/icqgq0n.png)
 _Despite not being at Phillip Island, Damo proves to be an able seaman. The dude flat out got in the green room. Killed it. 
-PS. Please assess the hogs on these two specimens at your own pleasure._
+PS. Please assess the hogs on these two specimens at your own pleasure. You can actually see the intense stress Damo's shorts are forced to endure, due to the hefty weight of his piece. Must be some quality fabric._
 
 ![Pitted](https://www.organicfacts.net/wp-content/uploads/kalamataolives.jpg)
 _Much like the surfing population of Phillip Island, these Kalamata olives are about to get fuckin' pitted. Apologies if Vass is now salivating from this image._
@@ -81,6 +81,9 @@ Falls Creek is the undisputed best place on the face of this planet. Located in 
 
 Boasting four terrain parks, 14 lifts, and an average snowfall of four metres per-year, Falls Creek is officially where I would like to be buried when I die at the sprightly age of 9,000 years old. I am nearly half way there. 
 
+![](https://imgur.com/j3CcGzE.png)
+_Falls Creek boasts dank-ass natural splendour, and even danker outfits, courtesy of the Model Receptionist, Manaturgers._
+
 While it is an outstanding destination, Falls Creek is not without its disadvantages. Compared to the more accessible Mount Buller, Falls Creek has far less Indian folk wearing jeans, tobogganing down main runs. However, with a keen eye, one can usually spot a jovial Indian wearing saturated denim on the slopes! Individuals with a strong proclivity for racial prejudice (such as Denis) will find this an easy task.
 
 ![](https://skimap.org/data/1164/2205/1502395738jpg_render.jpg)
@@ -89,10 +92,6 @@ _A trail map of Falls Creek. Interestingly, 'Black Runs' are for people of all s
 While it can be an expensive holiday, the mmrz are well worth it. Cheaper accommodation options exist off the mountain, allowing for maximum gnar with minimum destruction of the wallet. 
 
 Below are several photos from the past year at Falls Creek courtesy of the Model Receptionist.
-
-
-![](https://imgur.com/j3CcGzE.png)
-_Falls Creek boasts dank-ass natural splendour, and even danker outfits, courtesy of the Model Receptionist, Manaturgers._
 
 ![](https://imgur.com/2ZMuSBA.png)
 _Vujan has proven himself an able 'hype-man' at Falls Creek. He is also mah boy._
