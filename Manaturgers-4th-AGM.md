@@ -52,9 +52,9 @@ _Much like the surfing population of Phillip Island, these Kalamata olives are a
 ![Pita](https://cdn.apartmenttherapy.info/image/fetch/w_800,c_fit/https://s3.amazonaws.com/pixtruder/original_images/a7d6a0adbd72689089a7ff42c397764cc34fd5d1)
 _Many surfers enjoy Phillip Island for the fantastic waves. It is a great place to get pita'd. Further apologies, as it's highly likely Vass now has a diamond hard erection at the sight of this delicious bread._
 
-Local residents of Phillip Island are known for being jovial turds who do the old handshake trick that Brian Vasey loved so much.
+Localism is a concern among surfers, whereby local inhabitants display hostility to visiting surfers. Phillip Island is no exception. It is highly recommended for visiting surfers to remain respectful and vigilant in such territories.
 
-The photo sequence below shows an unsuspecting tourist being straight up Punk'd by a ruthless local.
+The photo sequence below shows an unsuspecting tourist being straight up Punk'd by a ruthless local in a heinous display of animosity.
 
 ![](https://imgur.com/2do1ljG.png)
 ![](https://imgur.com/dnDkKUI.png)
@@ -66,7 +66,7 @@ _Got eem._
 
 ![Wooden board](https://scontent-syd2-1.xx.fbcdn.net/v/t1.15752-9/s2048x2048/44987669_689221454811549_4711608054611705856_n.jpg?_nc_cat=110&_nc_ht=scontent-syd2-1.xx&oh=d49154d5f8369d96be533f34c5926cd8&oe=5CB6125F)
 
-_A board I sarfed._
+_No joke here, this was a board I sarfed one time. Was actually pretty cool._
 
 
 
@@ -106,7 +106,7 @@ Falls Creek lends itself to helping individuals be inverted. See the following i
 ![](https://imgur.com/kDysx6y.png)
 ![](https://imgur.com/ICIacQ7.png)
 
-It also provides ample room to demonstrate one's ability to suck balls! See here:
+It also provides ample room to practice eating shit. See here:
 
 ![](https://imgur.com/gR5DHCa.png)
 
@@ -116,7 +116,7 @@ Another attraction of Falls Creek is that it is a great place to slide on some p
 ![](https://scontent-syd2-1.xx.fbcdn.net/v/t35.18174-12/21952549_10155112342552635_628813300_o.jpg?_nc_cat=106&_nc_ht=scontent-syd2-1.xx&oh=a7f2aa88101da4cf50b55f23f98f94e5&oe=5C52DBE1)
 ![](https://scontent-syd2-1.xx.fbcdn.net/v/t35.18174-12/21985941_10155112342847635_1972406126_o.jpg?_nc_cat=105&_nc_ht=scontent-syd2-1.xx&oh=02a2b879e471aaa79260a4085d8dda4e&oe=5C51A66B)
 
-Overall, Falls Creek is a fantastic place that is well suited to leisure time. The Manaturgers would do well to set up a big ol' gang bang up there, or at least a short holiday up there. 
+Overall, Falls Creek is a fantastic place that is well suited to leisure time. The Manaturgers would do well to set up a big ol' gang bang up there, or perhaps a short holiday up there. 
 
 Yours truly, Model Receptionist.
 
