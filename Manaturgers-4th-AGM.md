@@ -41,16 +41,16 @@ _The beach breaks at Phillip Island allow capable surfers to get pitted. This [l
 
 ![Damo](https://i.imgur.com/icqgq0n.png)
 _Despite not being at Phillip Island, Damo proves to be an able seaman. The dude flat out got in the green room. Killed it. 
-PS. Please lower your gaze and assess the hogs on these two specimens._
+PS. Please assess the hogs on these two specimens at your own pleasure._
 
-![Pitted](https://www.thespruceeats.com/thmb/uF6ywTHa2qxPD9nOonw21s7wNkk=/1999x1500/filters:no_upscale():max_bytes(150000):strip_icc()/Greekolives-GettyImages-87114126-598b34640d327a0011750e06.jpg)
-_Much like the surfing population of Phillip Island, these olives are about to get fuckin' pitted._
+![Pitted](https://www.organicfacts.net/wp-content/uploads/kalamataolives.jpg)
+_Much like the surfing population of Phillip Island, these Kalamata olives are about to get fuckin' pitted. Apologies if Vass is now salivating from this image._
 
 
 
 
 ![Pita](https://cdn.apartmenttherapy.info/image/fetch/w_800,c_fit/https://s3.amazonaws.com/pixtruder/original_images/a7d6a0adbd72689089a7ff42c397764cc34fd5d1)
-_Many surfers enjoy Phillip Island for the fantastic waves. It is a great place to get pita'd._
+_Many surfers enjoy Phillip Island for the fantastic waves. It is a great place to get pita'd. Further apologies, as it's highly likely Vass now has a diamond hard erection at the sight of this delicious bread._
 
 Local residents of Phillip Island are known for being jovial turds who do the old handshake trick that Brian Vasey loved so much.
 
