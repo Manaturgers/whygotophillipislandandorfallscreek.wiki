@@ -39,8 +39,10 @@ _Phillip Island's numerous surf breaks._
 _The beach breaks at Phillip Island allow capable surfers to get pitted. This [link](https://www.pornhub.com/view_video.php?viewkey=ph5c13f6a2488a1) actually re-directs to a video playlist of some of the best tubes caught on camera at Phillip Island._
 
 
-
-
+![Damo]
+(https://scontent-syd2-1.xx.fbcdn.net/v/t1.15752-9/50955178_792003004493998_4463943623095877632_n.png?_nc_cat=102&_nc_ht=scontent-syd2-1.xx&oh=b80541d4dcade380122f07b1febbc86e&oe=5CFAC9AB)
+_Despite not being at Phillip Island, Damo proves to be an able seaman. The dude flat out got in the green room. Killed it. 
+PS. Check out the hogs on these two specimens._
 
 ![Pitted](https://www.thespruceeats.com/thmb/uF6ywTHa2qxPD9nOonw21s7wNkk=/1999x1500/filters:no_upscale():max_bytes(150000):strip_icc()/Greekolives-GettyImages-87114126-598b34640d327a0011750e06.jpg)
 _Much like the surfing population of Phillip Island, these olives are about to get fuckin' pitted._
