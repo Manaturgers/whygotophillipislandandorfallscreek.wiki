@@ -39,8 +39,7 @@ _Phillip Island's numerous surf breaks._
 _The beach breaks at Phillip Island allow capable surfers to get pitted. This [link](https://www.pornhub.com/view_video.php?viewkey=ph5c13f6a2488a1) actually re-directs to a video playlist of some of the best tubes caught on camera at Phillip Island._
 
 
-![Damo]
-(https://i.imgur.com/icqgq0n.png)
+![Damo](https://i.imgur.com/icqgq0n.png)
 _Despite not being at Phillip Island, Damo proves to be an able seaman. The dude flat out got in the green room. Killed it. 
 PS. Please lower your gaze and assess the hogs on these two specimens._
 
