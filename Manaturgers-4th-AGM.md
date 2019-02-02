@@ -64,15 +64,9 @@ The photo sequence below shows an unsuspecting tourist being straight up Punk'd 
 _Got eem._
 
 
-![Wooden board](https://scontent-syd2-1.xx.fbcdn.net/v/t1.15752-9/s2048x2048/44987669_689221454811549_4711608054611705856_n.jpg?_nc_cat=110&_nc_ht=scontent-syd2-1.xx&oh=d49154d5f8369d96be533f34c5926cd8&oe=5CB6125F)
-
-_No joke here, this was a board I sarfed one time. Was actually pretty cool._
-
-
-
 Phillip Island also capably hosts those there to get absolutely fuck eyed. See the below picture for an example of a complete piece of shit enjoying some of the nightlife on offer at Phillip Island.
 
-![](https://scontent-syd2-1.xx.fbcdn.net/v/t1.15752-9/49813217_2210844229182148_8539611628423872512_n.jpg?_nc_cat=110&_nc_ht=scontent-syd2-1.xx&oh=c655fc9450f89ad53a5bd462cc85eb8f&oe=5CBF08DD)
+![](https://scontent-syd2-1.xx.fbcdn.net/v/t1.0-9/49259703_10156273770587635_1820322112024346624_n.jpg?_nc_cat=108&_nc_ht=scontent-syd2-1.xx&oh=0270416f999173a47988f4a9587763a7&oe=5CBD0E93)
 _Look at this fucking piece of shit._
 ***
 # FALLS CREEK
